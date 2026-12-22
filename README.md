@@ -2,6 +2,16 @@
 
 Frontend web application for the PitchPass Turf & Court Booking platform.
 
+## Live Links
+- **Live Client App:** https://pitchpass-client.vercel.app
+- **Live Server API:** https://pitchpass-server.vercel.app
+- **Server Repository:** https://github.com/souravhalder-dev/PitchPass-server
+
+## Demo Accounts
+- **Admin:** `admin@pitchpass.com` / `Admin123!`
+- **Turf Owner:** `owner@pitchpass.com` / `Owner123!`
+- **Player:** `player@pitchpass.com` / `Player123!`
+
 ## Architecture Note
 All browser requests hit same-origin `/api/*`, which `next.config.ts` rewrites to `BACKEND_INTERNAL_URL/api/*`. This keeps the `httpOnly` JWT session cookie first-party across localhost and cloud deployments (Vercel + Render/Railway) and prevents hard-reload failures on private routes.
 
